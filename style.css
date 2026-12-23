@@ -1,0 +1,465 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #E8E6DF;
+    color: #203653;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background-color: #203653;
+    color: #E2C9A5;
+    text-align: center;
+    padding: 20px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* COMPANY NAME */
+
+header h1 {
+    color: #E2C9A5;
+    font-size: 2.5em;
+    margin: 0;
+}
+
+/* TAGLINE */
+
+header p {
+    color: #C99B70;
+    font-size: 1.2em;
+    margin-top: 5px;
+}
+
+.header-logo {
+    display: block;
+    width: 90px;
+    height: auto;
+    margin: 3px auto;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 25px;
+    box-sizing: border-box;
+}
+
+/* SECTION HEADINGS */
+
+main h1, main h2, main h3 {
+    color: #203653;
+    margin-top: 30px;
+    text-align: center;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #203653;
+    color: #E2C9A5;
+    text-align: center;
+    padding: 20px;
+    margin-top: 0;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* HOMEPAGE BANNER */
+
+.hero-banner {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.hero-banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* VILT COMPARISON GRID */
+
+.comparison-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1.5fr;
+    gap: 2px;
+    margin: 25px 0;
+    background-color: #203653;
+    border: 2px solid #203653;
+}
+
+.grid-heading {
+    background-color: #203653;
+    color: #C99B70;
+    font-weight: bold;
+    padding: 15px;
+    text-align: center;
+}
+
+.grid-item {
+    background-color: #F3F1EB;
+    color: #203653;
+    padding: 15px;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 700px) {
+    .comparison-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-heading {
+        text-align: left;
+    }
+}
+
+/* BROADCAST, WEB CONFERENCING, AND VILT IMAGE ROWS */
+
+.image-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 15px 0 30px;
+}
+
+.image-row img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* MOBILE IMAGE LAYOUT */
+
+@media (max-width: 700px) {
+    .image-row {
+        grid-template-columns: 1fr;
+    }
+
+    .image-row img {
+        height: auto;
+    }
+}
+
+/* WOODEN BRIDGE NAVIGATION */
+
+nav {
+    background-color: #E2C9A5;
+    margin-top: 20px;
+    padding: 5px 0;
+    border-top: 5px solid #A97950;
+    border-bottom: 5px solid #A97950;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+}
+
+/* BRIDGE PLANKS */
+
+nav a {
+    flex: 1;
+    color: #203653;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.0em;
+    padding: 10px 5px;
+    border-left: 2px solid #B18A60;
+    border-right: 2px solid #B18A60;
+    text-align: center;
+}
+
+/* BLANK END PLANKS */
+
+nav::before,
+nav::after {
+    content: "";
+    flex: 0 0 30px;
+    background-color: #E2C9A5;
+}
+
+/* HOVER EFFECT */
+
+nav a:hover {
+    background-color: #C99B70;
+}
+
+/* ACTIVE PAGE */
+
+nav a.active {
+    background-color: #C99B70;
+    color: #203653;
+}
+
+/* TECHNOLOGY PAGE BANNER */
+
+.technology-banner {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto 30px;
+}
+
+.technology-banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* YOUTUBE VIDEO EMBEDS */
+
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+    margin: 20px auto;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 5px;
+}
+
+/* UTILIZATION PAGE IMAGES */
+
+.utilization-image {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin: 15px auto 25px;
+}
+
+/* FOOTER LOGOS */
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.footer-logo {
+    width: 50px;
+    height: auto;
+}
+
+.footer-text {
+    text-align: center;
+}
+/* CONTACT FORM FIELDS */
+
+#contact-form label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #203653;
+    text-align: left;
+}
+
+#contact-form input,
+#contact-form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 0;
+    border: 1px solid #C99B70;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+}
+
+#contact-form textarea {
+    resize: vertical;
+}
+
+/* CONTACT FORM BUTTONS */
+
+#contact-form button {
+    border: 2px solid #203653;
+    padding: 12px 22px;
+    margin: 20px 10px 0 0;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* CLEAR FORM BUTTON */
+
+#contact-form button[type="reset"] {
+    background-color: #C99B70;
+    color: #203653;
+}
+
+/* SUBMIT BUTTON */
+
+#contact-form button[type="submit"] {
+    background-color: #203653;
+    color: #E2C9A5;
+    border: 2px solid #C99B70;
+}
+
+/* INTERNATIONAL PHONE INPUT */
+
+.phone-input {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+}
+
+.phone-input select {
+    width: 220px;
+    padding: 12px;
+    border: 1px solid #C99B70;
+    border-radius: 4px;
+    font-size: 1em;
+    background-color: white;
+}
+
+.phone-input input {
+    flex: 1;
+    min-width: 0;
+}
+/* QUESTION MARK IMAGE */
+
+.question-image {
+    display: block;
+    width: 500px;
+    height: auto;
+    margin: 20px auto;
+}
+/* SENT PAGE IMAGE */
+
+.answer-image {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 25px auto;
+}
+/* WEB COMMUNICATION PLATFORM GRID */
+
+.platform-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+.platform-card {
+    background-color: #F3F1EB;
+    border: 1px solid #D5D1C7;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+    text-decoration: none;
+    color: #203653;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.platform-card img {
+    width: 130px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.platform-card span {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.platform-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* SIDE-BY-SIDE YOUTUBE VIDEOS */
+
+.video-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+.video-row .video-container {
+    width: 100%;
+    margin: 0;
+}
+
+/* STACK VIDEOS ON SMALLER SCREENS */
+
+@media (max-width: 700px) {
+    .video-row {
+        grid-template-columns: 1fr;
+    }
+}
+/* VILT SESSION WORKFLOW */
+
+.vilt-workflow {
+    max-width: 1000px;
+    margin: 50px auto;
+}
+
+.vilt-workflow > p {
+    text-align: center;
+    max-width: 850px;
+    margin: 20px auto 35px;
+}
+
+.workflow-step {
+    background-color: #F3F1EB;
+    border: 1px solid #D5D1C7;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 35px 0;
+    text-align: center;
+}
+
+.workflow-step h3 {
+    color: #203653;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.workflow-image {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    margin: 0 auto 20px;
+    border-radius: 6px;
+}
+
+.workflow-step p {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: left;
+    line-height: 1.6;
+}
